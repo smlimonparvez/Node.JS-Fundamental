@@ -12,7 +12,7 @@ const addTotal = (x, y) => {
 
 // you can add aliase name
 module.exports = {
-    studentName: students,
+    studentsName: students,
     numValue: x,
     addFunction: addTotal
 }
